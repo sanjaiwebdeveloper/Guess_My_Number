@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    background-color: #222;
+    color: #eee;
+    text-align: center;
+}
+header{
+    position: relative;
+}
+.again{
+    position: absolute;
+    left: 10px;
+    top: 20px;
+   
+}
+.between{
+    position: absolute;
+    right: 10px;
+    top: 20px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+h1{
+    padding: 50px ;
+    font-size: 45px;
+}
+.number{
+background-color: #eee;
+height: 100px;
+width: 130px;
+margin-left: auto;
+margin-right: auto;
+margin-bottom: 20px;
+color: #222;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align:center;
+font-size: 45px;
+font-weight: 600;
+}
+main{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+.left,.right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.guess{
+    font-size: 32px;
+    width: 200px;
+    height: 120px;
+    margin-bottom: 16px;
+}
+.btn{
+    font-size: 22px;
+    padding: 15px 35px;
+    border: none;
+    background-color: #eee;
+    color: #111;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn:hover{
+    background-color: #ddd;
+}
+.message{
+    font-size: 26px;
+    margin: 16px auto;
+    font-weight: bold;
+}
+.label-score,.label-highscore{
+    font-size: 21px;
+    margin: 8px auto;
+}
+
+
+
+
